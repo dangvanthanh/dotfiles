@@ -30,7 +30,6 @@ brew 'helix'
 brew 'starship'
 brew 'zoxide'
 brew 'yazi'
-brew 'zellij'
 brew 'hunk'
 
 # Language Server Protocol
@@ -48,8 +47,6 @@ cask 'firefox'
 cask 'google-chrome'
 
 cask 'zed'
-cask 'ghostty'
-cask 'dbngin'
 
 cask 'blender'
 cask 'inkscape'
